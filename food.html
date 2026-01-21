@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Список продуктов</title>
+<style>
+  .product-list {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 10px; 
+    justify-content: center; 
+    margin: 20px;
+  }
+
+
+  .product {
+    box-sizing: border-box;
+    border: 2px solid #000; 
+    width: 150px; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+  }
+
+  
+  .product-icon {
+    font-size: 50px; 
+    margin-bottom: 10px;
+  }
+
+  
+  .product-name {
+    font-size: 16px;
+    text-align: center;
+  }
+
+  .footer {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 18px;
+  }
+</style>
+</head>
+<body>
+
+<h1>Список продуктов</h1>
+
+<div class="product-list">
+  <div class="product">
+    <div class="product-icon">🌶️</div>
+    <div class="product-name">Перец</div>
+  </div>
+  <div class="product">
+    <div class="product-icon">🍎</div>
+    <div class="product-name">Яблоко</div>
+  </div>
+  <div class="product">
+    <div class="product-icon">🧀</div>
+    <div class="product-name">Сыр</div>
+  </div>
+  <div class="product">
+    <div class="product-icon">🌽</div>
+    <div class="product-name">Кукуруза</div>
+  </div>
+  <div class="product">
+    <div class="product-icon">🍄</div>
+    <div class="product-name">Гриб</div>
+  </div>
+  <div class="product">
+    <div class="product-icon">🧄</div>
+    <div class="product-name">Чеснок</div>
+  </div>
+  <div class="product">
+    <div class="product-icon">🍖</div>
+    <div class="product-name">Говядина</div>
+  </div>
+  <div class="product">
+    <div class="product-icon">🐟</div>
+      <div class="product-name">Рыба</div>
+    </div>
+    <div class="product">
+      <div class="product-icon">🥚</div>
+        <div class="product-name">Яйцо</div>
+      </div>
+      <div class="product">
+        <div class="product-icon">🌿</div>
+        <div class="product-name">Кориандр</div>
+      </div>
+</div>
+
+<div class="footer">that’s all</div>
+
+</body>
+</html>
